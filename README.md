@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tagoncalves.dev"><img src="assets/banner.svg" alt="Tomás Goncalves — Software Developer &amp; Founder of Nerum" width="100%" /></a>
+  <a href="https://tagoncalves.dev"><img src="banner.svg" alt="Tomás Goncalves — Software Developer &amp; Founder of Nerum" width="100%" /></a>
 </p>
 
 <p align="center">
